@@ -1,0 +1,414 @@
+{
+ "data": {
+  "startRow": 0,
+  "prePage": 0,
+  "hasNextPage": false,
+  "nextPage": 0,
+  "pageSize": 50,
+  "endRow": 0,
+  "list": [
+   {
+    "raceId": 37,
+    "referUrl": "https://afac.alipay.com/",
+    "raceStartTime": "2026-06-08 00:00:00",
+    "bonus": 1000000,
+    "highlightEn": "",
+    "teamCount": 4772,
+    "nameEn": "",
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/37/WB02138154/7b5b25wfsqgp55l2.png",
+    "isSeries": 1,
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/37/WB02138154/gh36qi9f586dedeq.png",
+    "highlight": "",
+    "raceEndTime": "2026-08-30 23:59:59",
+    "trackList": [
+     {
+      "raceId": 532489,
+      "referUrl": "",
+      "raceListStatus": 4,
+      "raceStartTime": "2026-06-08 10:00:00",
+      "bonus": 1000000,
+      "highlightEn": "",
+      "teamCount": 1245,
+      "nameEn": "",
+      "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532489/1111483656572074/743ap0mii2gx8udg.png",
+      "isSeries": 0,
+      "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532489/1111483656572074/1jvxtqtnm7f8dlz8.jpg",
+      "highlight": "",
+      "raceEndTime": "2026-08-31 11:59:59",
+      "visualTab": 1,
+      "tagsList": [
+       {
+        "tagId": 129,
+        "tagType": "RACE",
+        "tagNameCn": "‌金融",
+        "tagName": "Finance"
+       },
+       {
+        "tagId": 171,
+        "tagType": "RACE",
+        "tagNameCn": "蚂蚁集团竞赛",
+        "tagName": "Ant Group Competition"
+       },
+       {
+        "tagId": 149,
+        "tagType": "RACE",
+        "tagNameCn": "大语言模型",
+        "tagName": "‌LLM"
+       },
+       {
+        "tagId": 154,
+        "tagType": "RACE",
+        "tagNameCn": "智能体",
+        "tagName": "Agent"
+       }
+      ],
+      "name": "AFAC2026挑战组-赛题一：市场参与者交易行为识别与资金流向分析",
+      "currency": 0,
+      "introduction": "在上海市科学技术委员会指导下，国内外30多家顶尖高校、学术机构和金融科技企业联合发起\"AFAC2026金融智能创新大赛\"。\n\nAFAC大赛设立算法赛、应用赛的综合赛制结构，旨在以真题促真力，以金融行业内真实案例及海量真实数据为牵引，设立百万奖金池，鼓励业内外具有潜力的创新者积极参与，将赛事成果应用到实际产业中。同时，AFAC大赛也是“创·在上海”国际创新创业大赛的专题赛之一。"
+     },
+     {
+      "raceId": 532490,
+      "referUrl": "",
+      "raceListStatus": 4,
+      "raceStartTime": "2026-06-07 10:00:00",
+      "bonus": 1000000,
+      "highlightEn": "",
+      "teamCount": 979,
+      "nameEn": "",
+      "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532490/1111483656572074/9azoazwumroe3qj8.png",
+      "isSeries": 0,
+      "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532490/1111483656572074/y2a1eojldiggdvmk.jpg",
+      "highlight": "",
+      "raceEndTime": "2026-08-31 23:59:59",
+      "visualTab": 1,
+      "tagsList": [
+       {
+        "tagId": 129,
+        "tagType": "RACE",
+        "tagNameCn": "‌金融",
+        "tagName": "Finance"
+       },
+       {
+        "tagId": 171,
+        "tagType": "RACE",
+        "tagNameCn": "蚂蚁集团竞赛",
+        "tagName": "Ant Group Competition"
+       },
+       {
+        "tagId": 149,
+        "tagType": "RACE",
+        "tagNameCn": "大语言模型",
+        "tagName": "‌LLM"
+       },
+       {
+        "tagId": 150,
+        "tagType": "RACE",
+        "tagNameCn": "多模态",
+        "tagName": "Multimodal"
+       }
+      ],
+      "name": "AFAC2026挑战组-赛题二：复杂金融文档还原挑战",
+      "currency": 0,
+      "introduction": "在上海市科学技术委员会指导下，国内外30多家顶尖高校、学术机构和金融科技企业联合发起\"AFAC2026金融智能创新大赛\"。\n\nAFAC大赛设立算法赛、应用赛的综合赛制结构，旨在以真题促真力，以金融行业内真实案例及海量真实数据为牵引，设立百万奖金池，鼓励业内外具有潜力的创新者积极参与，将赛事成果应用到实际产业中。"
+     },
+     {
+      "raceId": 532487,
+      "referUrl": "",
+      "raceListStatus": 4,
+      "raceStartTime": "2026-06-08 10:00:00",
+      "bonus": 1000000,
+      "highlightEn": "",
+      "teamCount": 845,
+      "nameEn": "",
+      "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532487/1111483656572074/1ez6cvn483kp38k6.png",
+      "isSeries": 0,
+      "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532487/1111483656572074/zhi9s70xajkbi5qr.jpg",
+      "highlight": "",
+      "raceEndTime": "2026-08-31 23:59:59",
+      "visualTab": 1,
+      "tagsList": [
+       {
+        "tagId": 129,
+        "tagType": "RACE",
+        "tagNameCn": "‌金融",
+        "tagName": "Finance"
+       },
+       {
+        "tagId": 154,
+        "tagType": "RACE",
+        "tagNameCn": "智能体",
+        "tagName": "Agent"
+       },
+       {
+        "tagId": 171,
+        "tagType": "RACE",
+        "tagNameCn": "蚂蚁集团竞赛",
+        "tagName": "Ant Group Competition"
+       },
+       {
+        "tagId": 149,
+        "tagType": "RACE",
+        "tagNameCn": "大语言模型",
+        "tagName": "‌LLM"
+       }
+      ],
+      "name": "AFAC2026挑战组-赛题三：稀疏反馈下的自动化实验挑战",
+      "currency": 0,
+      "introduction": "在上海市科学技术委员会指导下，国内外30多家顶尖高校、学术机构和金融科技企业联合发起\"AFAC2026金融智能创新大赛\"。\n\nAFAC大赛设立算法赛、应用赛的综合赛制结构，旨在以真题促真力，以金融行业内真实案例及海量真实数据为牵引，设立百万奖金池，鼓励业内外具有潜力的创新者积极参与，将赛事成果应用到实际产业中。同时，AFAC大赛也是“创·在上海”国际创新创业大赛的专题赛之一。"
+     },
+     {
+      "raceId": 532486,
+      "referUrl": "",
+      "raceListStatus": 4,
+      "raceStartTime": "2026-06-06 10:00:00",
+      "bonus": 1000000,
+      "highlightEn": "",
+      "teamCount": 1703,
+      "nameEn": "",
+      "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532486/1111483656572074/k4zeeytz0f4uxojx.png",
+      "isSeries": 0,
+      "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532486/1111483656572074/v6u5ldy931oqigpj.jpg",
+      "highlight": "",
+      "raceEndTime": "2026-08-31 23:59:59",
+      "visualTab": 1,
+      "tagsList": [
+       {
+        "tagId": 129,
+        "tagType": "RACE",
+        "tagNameCn": "‌金融",
+        "tagName": "Finance"
+       },
+       {
+        "tagId": 154,
+        "tagType": "RACE",
+        "tagNameCn": "智能体",
+        "tagName": "Agent"
+       },
+       {
+        "tagId": 171,
+        "tagType": "RACE",
+        "tagNameCn": "蚂蚁集团竞赛",
+        "tagName": "Ant Group Competition"
+       },
+       {
+        "tagId": 149,
+        "tagType": "RACE",
+        "tagNameCn": "大语言模型",
+        "tagName": "‌LLM"
+       }
+      ],
+      "name": "AFAC2026挑战组-赛题四：金融长文本Agent 的动态记忆压缩与高效问答挑战",
+      "currency": 0,
+      "introduction": "在上海市科学技术委员会指导下，国内外30多家顶尖高校、学术机构和金融科技企业联合发起\"AFAC2026金融智能创新大赛\"。\n\nAFAC大赛设立算法赛、应用赛的综合赛制结构，旨在以真题促真力，以金融行业内真实案例及海量真实数据为牵引，设立百万奖金池，鼓励业内外具有潜力的创新者积极参与，将赛事成果应用到实际产业中。同时，AFAC大赛也是“创·在上海”国际创新创业大赛的专题赛之一。"
+     }
+    ],
+    "visualTab": 1,
+    "tagsList": [
+     {
+      "tagId": 129,
+      "tagType": "RACE",
+      "tagNameCn": "‌金融",
+      "tagName": "Finance"
+     }
+    ],
+    "name": "AFAC2026金融智能创新大赛",
+    "introduction": "在上海市科学技术委员会指导下，国内外30多家顶尖高校、学术机构和金融科技企业联合发起\"AFAC2026金融智能创新大赛\"。 AFAC大赛设立算法赛、应用赛的综合赛制结构，旨在以真题促真力，以金融行业内真实案例及海量真实数据为牵引，设立百万奖金池，鼓励业内外具有潜力的创新者积极参与，将赛事成果应用到实际产业中。同时，AFAC大赛也是“创·在上海”国际创新创业大赛的专题赛之一。"
+   },
+   {
+    "raceId": 532536,
+    "referUrl": "",
+    "raceListStatus": 2,
+    "raceStartTime": "2026-10-29 00:00:00",
+    "bonus": 88500,
+    "highlightEn": "",
+    "teamCount": 17446,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532536/WB02138154/tkqwmsjgp49smni9.png",
+    "isSeries": 0,
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532536/WB02138154/kwun3zgog29adojb.jpg",
+    "highlight": "免费算力支持、实习内推机会",
+    "raceEndTime": "2026-12-15 18:00:00",
+    "visualTab": 1,
+    "tagsList": [
+     {
+      "tagId": 135,
+      "tagType": "RACE",
+      "tagNameCn": "信息技术",
+      "tagName": "IT"
+     },
+     {
+      "tagId": 133,
+      "tagType": "RACE",
+      "tagNameCn": "教育",
+      "tagName": "Education"
+     }
+    ],
+    "name": "2026 Qoder 高校创造力大赛",
+    "currency": 0,
+    "introduction": "2026 Qoder 高校创造力大赛面向全国在校大学生（含港澳台本科生与硕博研究生），不限专业。参赛者用 Qoder 完成一个完整项目，部署到 Qoder Sites 并开放公开访问，于 11 月 30 日 18:00 前在天池赛题页论坛发布作品帖。\n\n大赛设 StudyHack 学习科研、LifeHack 生活娱乐、Hack4Good 技术向善三个赛道，分别评分、分别设奖，选手任选其一：Stud"
+   },
+   {
+    "raceId": 532514,
+    "referUrl": "",
+    "raceListStatus": 4,
+    "raceStartTime": "2026-09-11 00:00:00",
+    "bonus": 280000,
+    "highlightEn": "",
+    "teamCount": 1864,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532514/1856796652288102/es1umzxt4g388xqj.png",
+    "isSeries": 0,
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532514/WB02138154/e4op7k6ztlpq4srr.png",
+    "highlight": "",
+    "raceEndTime": "2026-11-16 23:59:59",
+    "visualTab": 1,
+    "tagsList": [
+     {
+      "tagId": 177,
+      "tagType": "RACE",
+      "tagNameCn": "机器人",
+      "tagName": "机器人"
+     },
+     {
+      "tagId": 153,
+      "tagType": "RACE",
+      "tagNameCn": "计算机视觉‌",
+      "tagName": "CV"
+     }
+    ],
+    "name": "蚂蚁灵波具身大模型挑战赛",
+    "currency": 0,
+    "introduction": "蚂蚁灵波具身大模型挑战赛由蚂蚁灵波科技、魔搭社区、阿里云天池共同发起，是一场面向具身智能开发者的算法挑战赛。\n\n赛事基于开源 LingBot-VLA 2.0 模型搭建统一评测体系，由线上初赛和线下真机黑客马拉松两个阶段组成，面向全球企业、高校、个人开发者及技术爱好者开放。\n\n本次赛事希望让更多开发者真正上手 LingBot-VLA 2.0，在统一任务与真实机器人场景中验证模型复现、训练调优、泛化评"
+   },
+   {
+    "raceId": 532512,
+    "referUrl": "",
+    "raceListStatus": 0,
+    "raceStartTime": "2026-08-20 00:00:00",
+    "bonus": 0,
+    "highlightEn": "",
+    "teamCount": 651,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532512/1242990779776242/mpf88jwki1wxqu98.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532512/1242990779776242/ct6vf7dcyk6ekm26.png",
+    "isSeries": 0,
+    "coverUrl": "",
+    "highlight": "",
+    "signupEndTime": "2027-09-30 23:59:59",
+    "raceEndTime": "2027-09-30 23:59:59",
+    "signupStartTime": "2026-10-03 00:00:00",
+    "visualTab": 1,
+    "tagsList": [
+     {
+      "tagId": 132,
+      "tagType": "RACE",
+      "tagNameCn": "‌医疗健康",
+      "tagName": "Medical Health"
+     },
+     {
+      "tagId": 151,
+      "tagType": "RACE",
+      "tagNameCn": "自然语言处理",
+      "tagName": "NLP"
+     },
+     {
+      "tagId": 149,
+      "tagType": "RACE",
+      "tagNameCn": "大语言模型",
+      "tagName": "‌LLM"
+     }
+    ],
+    "name": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
+    "currency": 0,
+    "introduction": "第十二届中国健康信息处理大会（CHIP 2026）评测-赛后评测"
+   },
+   {
+    "raceId": 532510,
+    "referUrl": "",
+    "raceListStatus": 0,
+    "raceStartTime": "2026-08-07 00:00:00",
+    "bonus": 20000,
+    "highlightEn": "",
+    "teamCount": 3135,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532510/WB02138154/ii3xu35t8oa3rrzp.png",
+    "isSeries": 0,
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532510/WB02138154/mrdygxrul3ypaahs.jpg",
+    "highlight": "",
+    "signupEndTime": "2026-12-31 23:59:59",
+    "raceEndTime": "2026-12-31 23:59:59",
+    "signupStartTime": "2026-10-01 00:00:00",
+    "visualTab": 1,
+    "tagsList": [
+     {
+      "tagId": 151,
+      "tagType": "RACE",
+      "tagNameCn": "自然语言处理",
+      "tagName": "NLP"
+     },
+     {
+      "tagId": 149,
+      "tagType": "RACE",
+      "tagNameCn": "大语言模型",
+      "tagName": "‌LLM"
+     }
+    ],
+    "name": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
+    "currency": 0,
+    "introduction": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取\n题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取\n或简单推理计算，最终提交可自动评分的 Excel 结果文件。"
+   },
+   {
+    "raceId": 532537,
+    "referUrl": "",
+    "raceListStatus": 0,
+    "raceStartTime": "2026-11-30 00:00:00",
+    "bonus": 100000,
+    "highlightEn": "",
+    "teamCount": 33,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532537/WB02138154/4ojq9n4qv74hbwqm.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532537/WB02138154/ab3xmlbi50thi25s.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532537/WB02138154/kkoq6aq9nylv7e2j.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532537/WB02138154/heng7fydof990s5b.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532537/WB02138154/4mdxsi6v9om777mx.png",
+    "isSeries": 0,
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532537/WB02138154/6afxkagahub3bomr.png",
+    "highlight": "奖金",
+    "signupEndTime": "2027-02-15 23:59:59",
+    "raceEndTime": "2027-03-02 23:59:59",
+    "signupStartTime": "2026-11-30 00:00:00",
+    "visualTab": 1,
+    "tagsList": [],
+    "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+    "currency": 0,
+    "introduction": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）。面向工程档案整理与改造设计中的图纸复用需求，参赛团队研发工程图纸矢量重建智能体：以工程图纸PNG图像及配套说明为输入，完成图像解析、图元重建、工程语义标注、文字识别与结果校验，输出可编辑、可检索的SVG矢量图纸，任务涵盖建筑施工图与结构施工图。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基"
+   },
+   {
+    "raceId": 532538,
+    "referUrl": "",
+    "raceListStatus": 0,
+    "raceStartTime": "2026-11-30 00:00:00",
+    "bonus": 100000,
+    "highlightEn": "",
+    "teamCount": 18,
+    "orgUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532538/WB02138154/ycvehdhmsa1cs0rh.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532538/WB02138154/bsvii4xzizmevnhb.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532538/WB02138154/pj3if2kk4xws2xy0.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532538/WB02138154/v33p5fwrx4axb2iu.png;https://static.tianchi.aliyun.com/tianchi/race/images/prod/532538/WB02138154/0m4ng8jt1wfbx5de.png",
+    "isSeries": 0,
+    "coverUrl": "https://static.tianchi.aliyun.com/tianchi/race/images/prod/532538/WB02138154/xwkv41cjulvhuk68.png",
+    "highlight": "奖金",
+    "signupEndTime": "2027-02-15 23:59:59",
+    "raceEndTime": "2027-03-02 23:59:59",
+    "signupStartTime": "2026-11-30 00:00:00",
+    "visualTab": 1,
+    "tagsList": [],
+    "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+    "currency": 0,
+    "introduction": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、"
+   }
+  ],
+  "pageNum": 1,
+  "navigatePages": 0,
+  "total": 603,
+  "navigateFirstPage": 0,
+  "pages": 0,
+  "size": 0,
+  "isLastPage": false,
+  "hasPreviousPage": false,
+  "navigateLastPage": 0,
+  "isFirstPage": false
+ },
+ "code": "SUCCESS",
+ "message": null,
+ "traceId": "42803903-d520-45f9-ab51-4e9f727c5eb0",
+ "success": true,
+ "httpStatusCode": 200
+}

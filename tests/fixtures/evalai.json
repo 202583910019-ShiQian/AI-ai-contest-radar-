@@ -1,0 +1,95 @@
+{
+ "count": 18,
+ "next": null,
+ "previous": null,
+ "results": [
+  {
+   "id": 2742,
+   "title": "2026 Genomes to Fields (G2F) Maize Genotype x Environment Prediction Competition",
+   "short_description": "Maize Yield Prediction Challenge hosted by the G2F Genotype by Environment Project",
+   "description": "<p><b> QUICK LINKS:</b></p>\r\n<p> DATA: <a href=\"https://drive.google.com/drive/folders/1qXR0UV-iQA5vz3ICwtIhrq2XmHL84jru?usp=sharing\" target=\"_blank\"> Training and testing data available here.</a> Note that yield measurements from the test set are still being collected, so data may be updated up unt",
+   "start_date": "2026-11-16T05:00:00Z",
+   "end_date": "2027-01-16T04:59:59Z",
+   "creator": {
+    "id": 1791,
+    "team_name": "G2F_GxE",
+    "created_by": "jdwr47",
+    "team_url": ""
+   },
+   "list_tags": [
+    "machine-learning",
+    "agriculture",
+    "data-science",
+    "yield"
+   ],
+   "has_prize": false,
+   "is_registration_open": true
+  },
+  {
+   "id": 2703,
+   "title": "CLIP2 - The 2nd Cadenza Lyrics Intelligibility Prediction Challenge",
+   "short_description": "Lyrics Intelligibility Prediction",
+   "description": "<p>\r\n    Understanding the lyrics in music is key for music enjoyment.\r\n    People with hearing loss can have difficulties clearly and effortlessly hearing lyrics, however.\r\n    In speech technology, having metrics to automatically evaluate intelligibility has driven improvements in speech enhanceme",
+   "start_date": "2026-06-08T00:00:00Z",
+   "end_date": "2027-01-08T23:59:59Z",
+   "creator": {
+    "id": 4316,
+    "team_name": "Cadenza Project Team",
+    "created_by": "groa",
+    "team_url": "https://cadenzachallenge.org/"
+   },
+   "list_tags": [
+    "lyric-intelligibility",
+    "signal-processing",
+    "machine-learning",
+    "music"
+   ],
+   "has_prize": false,
+   "is_registration_open": true
+  },
+  {
+   "id": 2672,
+   "title": "CVPR 2026 Roboflow-20VL Few-Shot Object Detection Challenge",
+   "short_description": "Few shot object detection challenge that welcomes use of state-of-the-art foundational vision-language models leveraging web-scale pre-training.",
+   "description": "<div><!--block--><strong><br>📢 PSA: Many teams are downloading the dataset incorrectly — this causes very low mAP on the server<br></strong><br></div><div><!--block--><br>We have noticed that many participants are downloading the dataset directly from the Roboflow website. This produces a raw COCO e",
+   "start_date": "2025-03-01T00:00:00Z",
+   "end_date": "2099-06-01T23:59:59Z",
+   "creator": {
+    "id": 3903,
+    "team_name": "roboflow-vl",
+    "created_by": "neeharperi",
+    "team_url": ""
+   },
+   "list_tags": [
+    "Detection",
+    "FSOD",
+    "Multi-Modal",
+    "VLMs"
+   ],
+   "has_prize": false,
+   "is_registration_open": true
+  },
+  {
+   "id": 2619,
+   "title": "Reliable VQA Challenge ICCV-CLVL 2025",
+   "short_description": "VQA models excel on VQAv2 accuracy, but struggle with knowing when they are wrong - a task known as Selective Prediction. This challenge focuses on evaluating VQA models' ability to predict when they are uncertain about their answers and to provide a confidence score for their predictions that align",
+   "description": "<p>\r\n    Visual Question Answering has been one of the core tasks in the Vision and Language Research Field. Approaches have significantly improved and maybe even saturated on datasets such as <a href=\"https://arxiv.org/abs/1612.00837\" target=\"_blank\">VQAv2</a> when measuring accuracy, with <a href=",
+   "start_date": "2025-08-04T21:59:59Z",
+   "end_date": "2100-01-01T07:59:59Z",
+   "creator": {
+    "id": 4213,
+    "team_name": "ICCV-CLVL-2025",
+    "created_by": "theseus180",
+    "team_url": ""
+   },
+   "list_tags": [
+    "reliability",
+    "vqa",
+    "iccv-2025",
+    "selective-prediction"
+   ],
+   "has_prize": false,
+   "is_registration_open": true
+  }
+ ]
+}

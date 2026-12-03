@@ -1,0 +1,85 @@
+name: radar
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      digest:
+        description: "Force a digest message"
+        type: boolean
+        default: false
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  run:
+    # Feedback issues trigger a run right away; other issues are ignored.
+    if: >-
+      github.event_name != 'issues' ||
+      (startsWith(github.event.issue.title, '[radar:') &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Restore state
+        run: |
+          mkdir -p data
+          # Exit code 2 means the branch does not exist yet (first run); anything else must abort
+          # so a network error never overwrites saved state with an empty database.
+          set +e
+          git ls-remote --exit-code --heads origin state
+          code=$?
+          set -e
+          if [ "$code" = 0 ]; then
+            git fetch --depth=1 origin state
+            git show FETCH_HEAD:radar.db > data/radar.db
+          elif [ "$code" != 2 ]; then
+            exit 1
+          fi
+
+      - name: Run radar
+        env:
+          WECOM_WEBHOOK_KEY: ${{ secrets.WECOM_WEBHOOK_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m contest_radar run ${{ inputs.digest && '--digest' || '' }}
+
+      - name: Save state
+        if: always() && hashFiles('data/radar.db') != ''
+        run: |
+          python - <<'EOF'
+          import sqlite3
+          db = sqlite3.connect("data/radar.db")
+          db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+          db.close()
+          EOF
+          tmp=$(mktemp -d)
+          cp data/radar.db "$tmp/radar.db"
+          cd "$tmp"
+          git init -q -b state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radar.db
+          git commit -qm "state $(date -u +%FT%TZ)"
+          # The state branch holds only the latest snapshot to keep the repo small.
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" state

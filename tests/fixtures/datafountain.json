@@ -1,0 +1,1340 @@
+{
+ "cmpt": {
+  "competitions": [
+   {
+    "id": 1169,
+    "title": "AI新睿人才“星探计划”",
+    "titleEn": "",
+    "subTitle": " ",
+    "startTime": "2026-04-06T16:00:00.000Z",
+    "endTime": "2026-08-31T15:59:59.000Z",
+    "isOpenSignup": 1,
+    "isPublished": 1,
+    "isTeamOpsFrozen": 0,
+    "maxTeamSize": 3,
+    "isRedance": 0,
+    "icon": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-03-30/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260330171807_141_1028-670491.jpg",
+    "isSyncData": 0,
+    "tags": [
+     {
+      "id": 21,
+      "code": "a0303",
+      "nameCn": "图像分割",
+      "nameEn": "Image segmentation"
+     }
+    ],
+    "industries": [
+     {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+     }
+    ],
+    "rewardType": 1,
+    "orderTime": "2026-04-06T16:00:00.000Z",
+    "reward": "90000",
+    "teams": 140,
+    "users": 163,
+    "organizers": [
+     {
+      "id": 292,
+      "name": " 烟台睿创微纳技术股份有限公司",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     }
+    ],
+    "race": {
+     "id": 261,
+     "title": "AI新睿人才“星探计划”",
+     "reward": "78000",
+     "endTime": "2026-08-31T23:59:59+08:00",
+     "startTime": "2026-04-07T00:00:00+08:00",
+     "description": " ",
+     "rewardType": 1
+    },
+    "typeLabel": "智能算法",
+    "typeId": 1,
+    "state": "OUT_SERVICE",
+    "stateOrder": 1,
+    "avatar": [
+     {
+      "id": 357400,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/d5a9e02a-bdd9-43c9-9dc4-3f2c109481f1.jpg",
+      "cmptId": 1169,
+      "userId": 7608855
+     },
+     {
+      "id": 356816,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/10e328c8-1bf7-42a1-901b-ace6e116b5f3.png",
+      "cmptId": 1169,
+      "userId": 13329230
+     },
+     {
+      "id": 358126,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/051d1367-778b-4c93-b25d-418ac5abb4b0.png",
+      "cmptId": 1169,
+      "userId": 13327422
+     },
+     {
+      "id": 356692,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/0f24ac7b-e544-4db4-9b76-bbb12a5b29db.jpg",
+      "cmptId": 1169,
+      "userId": 13328986
+     },
+     {
+      "id": 356098,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/d708d6a3-8397-4dfb-a422-289564d59f22.jpg",
+      "cmptId": 1169,
+      "userId": 7781924
+     }
+    ]
+   },
+   {
+    "id": 1166,
+    "title": "“猎鹰·微波智探”—雷达多目标智能探测与识别挑战",
+    "titleEn": "  ",
+    "subTitle": "  ",
+    "startTime": "2026-03-15T16:00:00.000Z",
+    "endTime": "2026-08-31T15:59:59.000Z",
+    "isOpenSignup": 1,
+    "isPublished": 1,
+    "isTeamOpsFrozen": 0,
+    "maxTeamSize": 3,
+    "isRedance": 0,
+    "icon": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-03-13/%E8%B5%9B%E9%A2%98%E5%9B%9B-824767.jpg",
+    "isSyncData": 0,
+    "tags": [
+     {
+      "id": 447,
+      "code": "a0416",
+      "nameCn": "人工智能",
+      "nameEn": "AI "
+     }
+    ],
+    "industries": [
+     {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+     }
+    ],
+    "rewardType": 1,
+    "orderTime": "2026-03-15T16:00:00.000Z",
+    "reward": "145000",
+    "teams": 584,
+    "users": 706,
+    "organizers": [
+     {
+      "id": 291,
+      "name": "中国电子学会&睿创微纳",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     }
+    ],
+    "race": {
+     "id": 259,
+     "title": "“睿创杯”第二届高校创新创业大赛",
+     "reward": "暂无",
+     "endTime": "2026-08-31T23:59:59+08:00",
+     "startTime": "2026-03-16T00:00:00+08:00",
+     "description": "  ",
+     "rewardType": 2
+    },
+    "typeLabel": "智能算法",
+    "typeId": 1,
+    "state": "OUT_SERVICE",
+    "stateOrder": 1,
+    "avatar": [
+     {
+      "id": 357486,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/bace68df-a5cf-46cc-97d0-d09b1f4a55b7.jpg",
+      "cmptId": 1166,
+      "userId": 13193294
+     },
+     {
+      "id": 357510,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/56d7d890-a5fb-4b45-a1c2-1007f90a7b39.jpg",
+      "cmptId": 1166,
+      "userId": 13330528
+     },
+     {
+      "id": 357999,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/3a453e89-86c1-4078-bffb-7c140e87f8e1.jpg",
+      "cmptId": 1166,
+      "userId": 13330860
+     },
+     {
+      "id": 357260,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/b8cde396-5c21-4e61-a1b6-32f1f65c1820.jpg",
+      "cmptId": 1166,
+      "userId": 7634402
+     },
+     {
+      "id": 358309,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/a304086c-0e64-4cfa-8685-99ba6ea4a9ba.png",
+      "cmptId": 1166,
+      "userId": 13330429
+     }
+    ]
+   },
+   {
+    "id": 1165,
+    "title": "具有多模态能力的客服智能体设计",
+    "titleEn": " ",
+    "subTitle": "  ",
+    "startTime": "2026-03-15T16:00:00.000Z",
+    "endTime": "2026-08-31T15:59:59.000Z",
+    "isOpenSignup": 1,
+    "isPublished": 1,
+    "isTeamOpsFrozen": 0,
+    "maxTeamSize": 3,
+    "isRedance": 0,
+    "icon": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-03-13/%E8%B5%9B%E9%A2%98%E4%B8%89-467402.jpg",
+    "isSyncData": 0,
+    "tags": [
+     {
+      "id": 449,
+      "code": "a0417",
+      "nameCn": "多模态",
+      "nameEn": "MultiModal Learning"
+     }
+    ],
+    "industries": [
+     {
+      "id": 414,
+      "code": "b99",
+      "nameCn": "其他",
+      "nameEn": "others"
+     }
+    ],
+    "rewardType": 1,
+    "orderTime": "2026-03-15T16:00:00.000Z",
+    "reward": "145000",
+    "teams": 875,
+    "users": 1106,
+    "organizers": [
+     {
+      "id": 291,
+      "name": "中国电子学会&睿创微纳",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     }
+    ],
+    "race": {
+     "id": 259,
+     "title": "“睿创杯”第二届高校创新创业大赛",
+     "reward": "暂无",
+     "endTime": "2026-08-31T23:59:59+08:00",
+     "startTime": "2026-03-16T00:00:00+08:00",
+     "description": "  ",
+     "rewardType": 2
+    },
+    "typeLabel": "智能算法",
+    "typeId": 1,
+    "state": "OUT_SERVICE",
+    "stateOrder": 1,
+    "avatar": [
+     {
+      "id": 358464,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/45f54565-e580-4edd-b0c6-6fa89c19653b.jpg",
+      "cmptId": 1165,
+      "userId": 7593495
+     },
+     {
+      "id": 358443,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/f84746f2-b998-46b8-baec-cce7ce13e58b.jpg",
+      "cmptId": 1165,
+      "userId": 13327186
+     },
+     {
+      "id": 358223,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/GCjikrUzkQCdUmTd6Luzwe0rkHbrvq1ZpjEtmtBj.jpeg",
+      "cmptId": 1165,
+      "userId": 7615239
+     },
+     {
+      "id": 358000,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/3a453e89-86c1-4078-bffb-7c140e87f8e1.jpg",
+      "cmptId": 1165,
+      "userId": 13330860
+     },
+     {
+      "id": 356739,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/b0c48a83-b99c-45fc-88d0-608a02046ad7.png",
+      "cmptId": 1165,
+      "userId": 13329084
+     }
+    ]
+   },
+   {
+    "id": 1164,
+    "title": "红外智感—红外开放世界全模态分割挑战",
+    "titleEn": " ",
+    "subTitle": "  ",
+    "startTime": "2026-03-15T16:00:00.000Z",
+    "endTime": "2026-07-30T15:59:59.000Z",
+    "isOpenSignup": 1,
+    "isPublished": 1,
+    "isTeamOpsFrozen": 0,
+    "maxTeamSize": 3,
+    "isRedance": 0,
+    "icon": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-03-13/%E8%B5%9B%E9%A2%98%E4%BA%8C-767147.jpg",
+    "isSyncData": 0,
+    "tags": [
+     {
+      "id": 21,
+      "code": "a0303",
+      "nameCn": "图像分割",
+      "nameEn": "Image segmentation"
+     }
+    ],
+    "industries": [
+     {
+      "id": 114,
+      "code": "b10",
+      "nameCn": "工业",
+      "nameEn": "Industry"
+     }
+    ],
+    "rewardType": 1,
+    "orderTime": "2026-03-15T16:00:00.000Z",
+    "reward": "145000",
+    "teams": 213,
+    "users": 269,
+    "organizers": [
+     {
+      "id": 291,
+      "name": "中国电子学会&睿创微纳",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     }
+    ],
+    "race": {
+     "id": 259,
+     "title": "“睿创杯”第二届高校创新创业大赛",
+     "reward": "暂无",
+     "endTime": "2026-08-31T23:59:59+08:00",
+     "startTime": "2026-03-16T00:00:00+08:00",
+     "description": "  ",
+     "rewardType": 2
+    },
+    "typeLabel": "智能算法",
+    "typeId": 1,
+    "state": "OUT_SERVICE",
+    "stateOrder": 1,
+    "avatar": [
+     {
+      "id": 358001,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/3a453e89-86c1-4078-bffb-7c140e87f8e1.jpg",
+      "cmptId": 1164,
+      "userId": 13330860
+     },
+     {
+      "id": 357003,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/e222f6fc-b34d-4890-90aa-59c358c25218.jpg",
+      "cmptId": 1164,
+      "userId": 13167169
+     },
+     {
+      "id": 357084,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/8b22e1f9-b9db-45dd-847e-db30ffecefe1.png",
+      "cmptId": 1164,
+      "userId": 13326039
+     },
+     {
+      "id": 357737,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/cc223948-e075-4270-bb03-330dbdf02e68.png",
+      "cmptId": 1164,
+      "userId": 13318847
+     },
+     {
+      "id": 357431,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/bace68df-a5cf-46cc-97d0-d09b1f4a55b7.jpg",
+      "cmptId": 1164,
+      "userId": 13193294
+     }
+    ]
+   },
+   {
+    "id": 975,
+    "title": "基于TuGraph Analytics的⾼性能图模式匹配算法设计",
+    "titleEn": "",
+    "subTitle": "基于蚂蚁开源的分布式实时图计算引擎TuGraph Analytics提供的⾼阶API编程接口，完成赛题指定的图模式匹配算法的实现，并尽可能提升算法的整体性能（包含构图、匹配、输出全部过程）。",
+    "startTime": "2023-09-24T16:00:00.000Z",
+    "endTime": "2023-12-31T15:59:59.000Z",
+    "isOpenSignup": 0,
+    "isPublished": 1,
+    "isTeamOpsFrozen": 1,
+    "maxTeamSize": 5,
+    "isRedance": 1,
+    "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2023-09-25/%E8%9A%82%E8%9A%81%E6%8A%80%E6%9C%AF%E7%A0%94%E7%A9%B6%E9%99%A21-748198.jpg",
+    "isSyncData": 0,
+    "tags": [
+     {
+      "id": 8,
+      "code": "a0105",
+      "nameCn": "连接分析",
+      "nameEn": "Connection analysis"
+     },
+     {
+      "id": 413,
+      "code": "a0405",
+      "nameCn": "图计算",
+      "nameEn": "Graph calculation"
+     }
+    ],
+    "industries": [
+     {
+      "id": 108,
+      "code": "b04",
+      "nameCn": "安全",
+      "nameEn": "Security"
+     }
+    ],
+    "rewardType": 1,
+    "orderTime": "2023-09-24T16:00:00.000Z",
+    "reward": "50000",
+    "teams": 481,
+    "users": 535,
+    "organizers": [
+     {
+      "id": 4,
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     },
+     {
+      "id": 220,
+      "name": "蚂蚁技术研究院",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     }
+    ],
+    "race": {
+     "id": 214,
+     "title": "2023 CCF 大数据与计算智能大赛",
+     "reward": "600000",
+     "endTime": "2023-12-31T23:59:59+08:00",
+     "startTime": "2023-09-25T00:00:00+08:00",
+     "description": "2023 CCF BDCI",
+     "rewardType": 1
+    },
+    "typeLabel": "智能算法",
+    "typeId": 1,
+    "state": "IN_SERVICE",
+    "stateOrder": 1,
+    "avatar": [
+     {
+      "id": 317112,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/d8b6c839-082b-4667-940d-c4c4b48f40bc.jpg",
+      "cmptId": 975,
+      "userId": 7628249
+     },
+     {
+      "id": 318402,
+      "avatar": "https://competition-oss.datafountain.cn/wid/avatars/Qe1fXkyDflE2pDRHeOcqaK97LaNRaS5m6oYAeGIv.jpg",
+      "cmptId": 975,
+      "userId": 7595257
+     },
+     {
+      "id": 318564,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/8fed2f8b-6220-4807-82ee-3c97d122fa13.jpg",
+      "cmptId": 975,
+      "userId": 13230434
+     },
+     {
+      "id": 322903,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/0ecf3b8e-73a4-449c-8c95-39d39d43e9ad.jpg",
+      "cmptId": 975,
+      "userId": 13208287
+     },
+     {
+      "id": 324080,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/9c8de0b0-12d9-401e-a952-ea7bfcf55632.jpg%211",
+      "cmptId": 975,
+      "userId": 13273491
+     }
+    ]
+   },
+   {
+    "id": 983,
+    "title": "多模态多方对话场景下的发言人识别",
+    "titleEn": "Multi-model Multi-party Speaker Identification, MMSI",
+    "subTitle": "本赛题收集了一个多模态多方对话说话人识别数据集。 \n数据集中每条数据包含多轮连续的对话内容，每轮对应一个视频帧，并标注了每帧中出现的人脸的位置、姓名。要求参赛者对于每轮对话从所有帧中出现的人脸的姓名中",
+    "startTime": "2023-10-13T16:00:00.000Z",
+    "endTime": "2099-12-31T15:59:59.000Z",
+    "isOpenSignup": 1,
+    "isPublished": 1,
+    "isTeamOpsFrozen": 1,
+    "maxTeamSize": 5,
+    "isRedance": 0,
+    "icon": "https://competition-oss.datafountain.cn/wid/uploads/images/2023-10-18/%E8%B5%9B%E9%A2%98%E5%9B%BE-794454.jpg",
+    "isSyncData": 0,
+    "tags": null,
+    "industries": [
+     {
+      "id": 417,
+      "code": "b19",
+      "nameCn": "大数据",
+      "nameEn": "Big data"
+     }
+    ],
+    "rewardType": 2,
+    "orderTime": "2023-10-13T16:00:00.000Z",
+    "reward": "CCF权威证书",
+    "teams": 103,
+    "users": 117,
+    "organizers": [
+     {
+      "id": 4,
+      "name": "中国计算机学会",
+      "role": 1,
+      "roleName": "主办单位",
+      "roleNameEn": "sponsing organizer"
+     }
+    ],
+    "race": {
+     "id": 214,
+     "title": "2023 CCF 大数据与计算智能大赛",
+     "reward": "600000",
+     "endTime": "2023-12-31T23:59:59+08:00",
+     "startTime": "2023-09-25T00:00:00+08:00",
+     "description": "2023 CCF BDCI",
+     "rewardType": 1
+    },
+    "typeLabel": "入门赛",
+    "typeId": 11,
+    "state": "IN_SERVICE",
+    "stateOrder": 0,
+    "avatar": [
+     {
+      "id": 351406,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/d04de572-8be2-401e-a815-c9b44cc9dc2a.png",
+      "cmptId": 983,
+      "userId": 13280386
+     },
+     {
+      "id": 324004,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/5cbf33a4-c16d-46e7-a52a-d62b77ae6bb2.jpg",
+      "cmptId": 983,
+      "userId": 13265067
+     },
+     {
+      "id": 330716,
+      "avatar": "https://competition-oss.datafountain.cn/dfwebsite-production/users/avatar/abf5e4c2-ef85-4979-b4a3-ac71ee2f8c53.jpg",
+      "cmptId": 983,
+      "userId": 13166590
+     },
+     {
+      "id": 330186,
+      "avatar": "https://competition-oss.datafountain.cn/files-datafountain-cn/users/avatar/b45190ed-bb16-4fe2-ba89-204eb6e9e270.webp",
+      "cmptId": 983,
+      "userId": 13249179
+     },
+     {
+      "id": 358465,
+      "avatar": "https://competition-oss.datafountain.cn/wid/users/avatar/45f54565-e580-4edd-b0c6-6fa89c19653b.jpg",
+      "cmptId": 983,
+      "userId": 7593495
+     }
+    ]
+   }
+  ],
+  "total": 370
+ },
+ "raceCategory": [
+  {
+   "id": 24,
+   "nameCn": "2022全国大数据与计算智能挑战赛",
+   "nameEn": "BigDS2022",
+   "sort": 163,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E6%8C%91%E6%88%98%E8%B5%9B%20872x160pt%403x-279044.png",
+   "bannerUrl": "https://www.datafountain.cn/special/BDSSF2022",
+   "bannerStatus": 1,
+   "bannerWapUrl": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E6%8C%91%E6%88%98%E8%B5%9B%20360x162pt-207573.jpg"
+  },
+  {
+   "id": 21,
+   "nameCn": "2022 CCF BDCI数字经济创新应用案例大赛",
+   "nameEn": "SZJJCXYY-2022CCFBDCI",
+   "sort": 162,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20220426174902-661154.jpg",
+   "bannerUrl": "https://www.datafountain.cn/special/SZJJCXYY-2022CCFBDCI",
+   "bannerStatus": 1,
+   "bannerWapUrl": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/wap-%E8%B5%9B%E4%BA%8Bbanner_%402x-730021.jpg"
+  },
+  {
+   "id": 20,
+   "nameCn": "2022 6G AI大赛",
+   "nameEn": "6G AI Competition",
+   "sort": 161,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/OPPO-6G%E7%AB%9E%E8%B5%9B%E8%B5%9B%E4%BA%8Bbanner-851595.jpg",
+   "bannerUrl": "https://www.datafountain.cn/special/OPPO-6G_AI/competition",
+   "bannerStatus": 1,
+   "bannerWapUrl": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/OPPO-6G%E5%85%AC%E4%BC%97%E5%8F%B7-983935.jpg"
+  },
+  {
+   "id": 25,
+   "nameCn": "2022CCF BDCI数字安全公开赛",
+   "nameEn": "2022CCF BDCI-360",
+   "sort": 160,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E4%B8%93%E9%A2%98%E9%A1%B5%E9%95%BFbanner%402x-213558.jpg",
+   "bannerUrl": "https://www.datafountain.cn/special/BDCI2022-Digitalsecurity",
+   "bannerStatus": 1,
+   "bannerWapUrl": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E7%A7%BB%E5%8A%A8%E7%AB%AFbanner-715583.jpg"
+  },
+  {
+   "id": 23,
+   "nameCn": "DF往届算法经典赛专题",
+   "nameEn": "classic match",
+   "sort": 159,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/872X162%402x-715384.jpg",
+   "bannerUrl": "https://www.datafountain.cn/special/DataFountainClassicMatch",
+   "bannerStatus": 1,
+   "bannerWapUrl": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/721X326%402x-253390.jpg"
+  },
+  {
+   "id": 18,
+   "nameCn": "2021 CCF大数据与计算智能大赛",
+   "nameEn": "2021 CCF BDCI",
+   "sort": 151,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E7%AB%9E%E8%B5%9B%E4%B8%93%E9%A2%98banner%402x-646330.png",
+   "bannerUrl": "https://www.datafountain.cn/special/BDCI2021/?utm_source=dfjszt",
+   "bannerStatus": 1,
+   "bannerWapUrl": null
+  },
+  {
+   "id": 13,
+   "nameCn": "第二届无线通信AI大赛",
+   "nameEn": "Wireless Communication AI Competition（WAIC）2nd",
+   "sort": 149,
+   "banner": "https://competition-oss.datafountain.cn/wid/uploads/race-filter-banner/%E7%AB%9E%E8%B5%9B%E4%B8%93%E9%A2%98%E5%9B%BE%402x-822890.png",
+   "bannerUrl": "https://www.datafountain.cn/special/IMT-2020-2/competition?lang=en-US",
+   "bannerStatus": 1,
+   "bannerWapUrl": null
+  }
+ ],
+ "cmptTags": [
+  {
+   "id": 1,
+   "code": "a01",
+   "nameCn": "数据挖掘",
+   "nameEn": "Data mining",
+   "rows": 52,
+   "sub": [
+    {
+     "id": 4,
+     "code": "a0101",
+     "nameCn": "RS推荐系统",
+     "nameEn": "Recommendation system",
+     "rows": 3
+    },
+    {
+     "id": 5,
+     "code": "a0102",
+     "nameCn": "计算广告",
+     "nameEn": "Calculating advertising",
+     "rows": 1
+    },
+    {
+     "id": 6,
+     "code": "a0103",
+     "nameCn": "异常检测",
+     "nameEn": "Abnormal detection",
+     "rows": 18
+    },
+    {
+     "id": 7,
+     "code": "a0104",
+     "nameCn": "回归预测",
+     "nameEn": "Regression prediction",
+     "rows": 40
+    },
+    {
+     "id": 8,
+     "code": "a0105",
+     "nameCn": "连接分析",
+     "nameEn": "Connection analysis",
+     "rows": 8
+    },
+    {
+     "id": 422,
+     "code": "a0106",
+     "nameCn": "数据增强",
+     "nameEn": "Data Augmentation",
+     "rows": 2
+    },
+    {
+     "id": 424,
+     "code": "a0107",
+     "nameCn": "聚类问题",
+     "nameEn": "Cluster",
+     "rows": 2
+    },
+    {
+     "id": 426,
+     "code": "a0109",
+     "nameCn": "分类问题",
+     "nameEn": "Multi-class classification",
+     "rows": 5
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "code": "a02",
+   "nameCn": "自然语言处理",
+   "nameEn": "Natural language processing",
+   "rows": 52,
+   "sub": [
+    {
+     "id": 9,
+     "code": "a0201",
+     "nameCn": "文本预处理",
+     "nameEn": "Text preprocessing",
+     "rows": 35
+    },
+    {
+     "id": 10,
+     "code": "a0202",
+     "nameCn": "序列标注",
+     "nameEn": "Sequence annotation",
+     "rows": 1
+    },
+    {
+     "id": 11,
+     "code": "a0203",
+     "nameCn": "关系抽取",
+     "nameEn": "Relation extraction",
+     "rows": 14
+    },
+    {
+     "id": 12,
+     "code": "a0204",
+     "nameCn": "文本分类",
+     "nameEn": "Text Categorization",
+     "rows": 24
+    },
+    {
+     "id": 13,
+     "code": "a0205",
+     "nameCn": "文本摘要",
+     "nameEn": "Text summarization",
+     "rows": 9
+    },
+    {
+     "id": 14,
+     "code": "a0206",
+     "nameCn": "知识图谱",
+     "nameEn": "Knowledge Graph",
+     "rows": 9
+    },
+    {
+     "id": 15,
+     "code": "a0207",
+     "nameCn": "情感分析",
+     "nameEn": "Emotion analysis",
+     "rows": 9
+    },
+    {
+     "id": 16,
+     "code": "a0208",
+     "nameCn": "语音识别",
+     "nameEn": "Speech Recognition",
+     "rows": 1
+    },
+    {
+     "id": 17,
+     "code": "a0209",
+     "nameCn": "对话系统",
+     "nameEn": "Dialogue system",
+     "rows": 3
+    },
+    {
+     "id": 18,
+     "code": "a0210",
+     "nameCn": "机器翻译",
+     "nameEn": "Machine Translation",
+     "rows": 2
+    },
+    {
+     "id": 416,
+     "code": "a0211",
+     "nameCn": "知识挖掘",
+     "nameEn": "Knowledge mining",
+     "rows": 1
+    },
+    {
+     "id": 427,
+     "code": "a0212",
+     "nameCn": "阅读理解",
+     "nameEn": "QA",
+     "rows": 1
+    },
+    {
+     "id": 437,
+     "code": "a0213",
+     "nameCn": "命名实体识别",
+     "nameEn": "Named Entity Recognition",
+     "rows": 1
+    },
+    {
+     "id": 438,
+     "code": "a0214",
+     "nameCn": "事件抽取",
+     "nameEn": "Event Extraction",
+     "rows": 1
+    },
+    {
+     "id": 439,
+     "code": "a0215",
+     "nameCn": "文本生成",
+     "nameEn": "Text Generation",
+     "rows": 1
+    },
+    {
+     "id": 445,
+     "code": "a0216",
+     "nameCn": "大语言模型",
+     "nameEn": "Large Language Model",
+     "rows": 17
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "code": "a03",
+   "nameCn": "计算机视觉",
+   "nameEn": "Computer vision",
+   "rows": 41,
+   "sub": [
+    {
+     "id": 19,
+     "code": "a0301",
+     "nameCn": "图像分类",
+     "nameEn": "image classification",
+     "rows": 24
+    },
+    {
+     "id": 20,
+     "code": "a0302",
+     "nameCn": "目标检测",
+     "nameEn": "Target Detection",
+     "rows": 24
+    },
+    {
+     "id": 21,
+     "code": "a0303",
+     "nameCn": "图像分割",
+     "nameEn": "Image segmentation",
+     "rows": 15
+    },
+    {
+     "id": 22,
+     "code": "a0304",
+     "nameCn": "目标跟踪",
+     "nameEn": "Target Tracking",
+     "rows": 6
+    },
+    {
+     "id": 23,
+     "code": "a0305",
+     "nameCn": "生成对抗网络GAN",
+     "nameEn": "GAN, Generative Adversarial Networks",
+     "rows": 6
+    },
+    {
+     "id": 421,
+     "code": "a0306",
+     "nameCn": "游戏AI",
+     "nameEn": "Game AI",
+     "rows": 1
+    },
+    {
+     "id": 423,
+     "code": "a0307",
+     "nameCn": "车道线检测",
+     "nameEn": "Lane detection",
+     "rows": 1
+    },
+    {
+     "id": 440,
+     "code": "a0309",
+     "nameCn": "目标识别",
+     "nameEn": "Target Recognition",
+     "rows": 6
+    }
+   ]
+  },
+  {
+   "id": 408,
+   "code": "a04",
+   "nameCn": "AI其他",
+   "nameEn": "Others",
+   "rows": 41,
+   "sub": [
+    {
+     "id": 409,
+     "code": "a0401",
+     "nameCn": "可视化",
+     "nameEn": "Visualization",
+     "rows": 6
+    },
+    {
+     "id": 410,
+     "code": "a0402",
+     "nameCn": "区块链",
+     "nameEn": "Blockchain",
+     "rows": 15
+    },
+    {
+     "id": 411,
+     "code": "a0403",
+     "nameCn": "脑机接口",
+     "nameEn": "Brain-computer interface",
+     "rows": 7
+    },
+    {
+     "id": 412,
+     "code": "a0404",
+     "nameCn": "性能优化",
+     "nameEn": "Performance optimization",
+     "rows": 17
+    },
+    {
+     "id": 413,
+     "code": "a0405",
+     "nameCn": "图计算",
+     "nameEn": "Graph calculation",
+     "rows": 5
+    },
+    {
+     "id": 429,
+     "code": "a0406",
+     "nameCn": "智能波束预测",
+     "nameEn": "intelligent beam prediction",
+     "rows": 1
+    },
+    {
+     "id": 430,
+     "code": "a0407",
+     "nameCn": "模型迁移",
+     "nameEn": "model transfer",
+     "rows": 1
+    },
+    {
+     "id": 431,
+     "code": "a0408",
+     "nameCn": "智能空口",
+     "nameEn": "intelligent air-interface",
+     "rows": 1
+    },
+    {
+     "id": 432,
+     "code": "a0409",
+     "nameCn": "无线电地图",
+     "nameEn": "radio map",
+     "rows": 1
+    },
+    {
+     "id": 433,
+     "code": "a0410",
+     "nameCn": "分布式学习",
+     "nameEn": "distributed learning",
+     "rows": 1
+    },
+    {
+     "id": 434,
+     "code": "a0411",
+     "nameCn": "智能网络",
+     "nameEn": "intelligent network",
+     "rows": 1
+    },
+    {
+     "id": 435,
+     "code": "a0412",
+     "nameCn": "元学习",
+     "nameEn": "meta-learning",
+     "rows": 1
+    },
+    {
+     "id": 441,
+     "code": "a0413",
+     "nameCn": "隐私计算",
+     "nameEn": "Privacy-preserving computation",
+     "rows": 3
+    },
+    {
+     "id": 443,
+     "code": "a0414",
+     "nameCn": "路径规划",
+     "nameEn": "Path Planning",
+     "rows": 3
+    },
+    {
+     "id": 446,
+     "code": "a0415",
+     "nameCn": "区块链",
+     "nameEn": "Blockchain",
+     "rows": 1
+    },
+    {
+     "id": 447,
+     "code": "a0416",
+     "nameCn": "人工智能",
+     "nameEn": "AI ",
+     "rows": 36
+    },
+    {
+     "id": 449,
+     "code": "a0417",
+     "nameCn": "多模态",
+     "nameEn": "MultiModal Learning",
+     "rows": 2
+    }
+   ]
+  }
+ ],
+ "industries": [
+  {
+   "id": 105,
+   "code": "b01",
+   "nameCn": "金融",
+   "nameEn": "Finance",
+   "rows": 15
+  },
+  {
+   "id": 106,
+   "code": "b02",
+   "nameCn": "医疗",
+   "nameEn": "Medical care",
+   "rows": 18
+  },
+  {
+   "id": 107,
+   "code": "b03",
+   "nameCn": "互联网",
+   "nameEn": "Internet",
+   "rows": 87
+  },
+  {
+   "id": 108,
+   "code": "b04",
+   "nameCn": "安全",
+   "nameEn": "Security",
+   "rows": 20
+  },
+  {
+   "id": 109,
+   "code": "b05",
+   "nameCn": "电力",
+   "nameEn": "Electricity power",
+   "rows": 8
+  },
+  {
+   "id": 110,
+   "code": "b06",
+   "nameCn": "娱乐",
+   "nameEn": "Entertainment",
+   "rows": 12
+  },
+  {
+   "id": 111,
+   "code": "b07",
+   "nameCn": "交通",
+   "nameEn": "Traffic",
+   "rows": 22
+  },
+  {
+   "id": 112,
+   "code": "b08",
+   "nameCn": "智慧城市",
+   "nameEn": "Smart city",
+   "rows": 13
+  },
+  {
+   "id": 113,
+   "code": "b09",
+   "nameCn": "通信",
+   "nameEn": "Communication",
+   "rows": 19
+  },
+  {
+   "id": 114,
+   "code": "b10",
+   "nameCn": "工业",
+   "nameEn": "Industry",
+   "rows": 19
+  },
+  {
+   "id": 115,
+   "code": "b11",
+   "nameCn": "零售",
+   "nameEn": "Retail",
+   "rows": 11
+  },
+  {
+   "id": 117,
+   "code": "b13",
+   "nameCn": "能源",
+   "nameEn": "Energy",
+   "rows": 7
+  },
+  {
+   "id": 118,
+   "code": "b14",
+   "nameCn": "社会",
+   "nameEn": "Sociology",
+   "rows": 25
+  },
+  {
+   "id": 119,
+   "code": "b15",
+   "nameCn": "汽车",
+   "nameEn": "Automobile",
+   "rows": 10
+  },
+  {
+   "id": 120,
+   "code": "b16",
+   "nameCn": "教育",
+   "nameEn": "Education",
+   "rows": 4
+  },
+  {
+   "id": 121,
+   "code": "b17",
+   "nameCn": "物流",
+   "nameEn": "Logistics",
+   "rows": 2
+  },
+  {
+   "id": 417,
+   "code": "b19",
+   "nameCn": "大数据",
+   "nameEn": "Big data",
+   "rows": 63
+  },
+  {
+   "id": 436,
+   "code": "b20",
+   "nameCn": "军事",
+   "nameEn": "Military",
+   "rows": 4
+  },
+  {
+   "id": 414,
+   "code": "b99",
+   "nameCn": "其他",
+   "nameEn": "others",
+   "rows": 64
+  }
+ ],
+ "recommends": {
+  "banner": [
+   {
+    "id": 51,
+    "type": 1,
+    "title": "DF算法经典赛专题",
+    "img": "https://competition-oss.datafountain.cn/wid/uploads/images/2022-06-08/721X326%402x-908424.jpg",
+    "targetUrl": "https://www.datafountain.cn/special/DataFountainClassicMatch",
+    "sort": 3,
+    "invalid": 1,
+    "createdAt": "2022-06-08T07:14:56.000Z",
+    "updatedAt": "2025-02-24T03:50:35.000Z"
+   }
+  ],
+  "cmpts": [
+   {
+    "id": 77,
+    "type": 2,
+    "title": "非正交导频与数据叠加传输接收方案设计",
+    "img": "",
+    "targetUrl": "https://www.datafountain.cn/competitions/1000",
+    "sort": 1,
+    "invalid": 1,
+    "createdAt": "2024-01-26T01:50:04.000Z",
+    "updatedAt": null
+   },
+   {
+    "id": 53,
+    "type": 2,
+    "title": "【首届】工业安全生产环境违规使用手机的识别",
+    "img": "",
+    "targetUrl": "https://www.datafountain.cn/competitions/506",
+    "sort": 3,
+    "invalid": 1,
+    "createdAt": "2022-06-08T07:19:18.000Z",
+    "updatedAt": "2022-06-08T07:19:30.000Z"
+   }
+  ],
+  "labs": [
+   {
+    "id": 18,
+    "type": 3,
+    "title": "使用长文本处理+基线模型识别医疗命名实体-DCIC2021",
+    "img": "",
+    "targetUrl": "https://work.datafountain.cn/forum?id=436&type=2&source=1",
+    "sort": 1,
+    "invalid": 1,
+    "createdAt": "2021-04-30T02:32:58.000Z",
+    "updatedAt": "2021-07-28T02:09:23.000Z"
+   },
+   {
+    "id": 17,
+    "type": 3,
+    "title": "基于随机森林算法实现电信用户流失预测任务",
+    "img": "",
+    "targetUrl": "https://work.datafountain.cn/forum?id=72&type=2&source=1",
+    "sort": 2,
+    "invalid": 1,
+    "createdAt": "2021-04-30T02:32:28.000Z",
+    "updatedAt": "2021-11-11T08:40:50.000Z"
+   },
+   {
+    "id": 38,
+    "type": 3,
+    "title": "通过自动加权图卷积神经网络算法实现反洗钱识别",
+    "img": "",
+    "targetUrl": "https://work.datafountain.cn/forum?id=354&type=2&source=1",
+    "sort": 2,
+    "invalid": 1,
+    "createdAt": "2021-07-28T02:09:01.000Z",
+    "updatedAt": "2021-07-28T02:09:54.000Z"
+   },
+   {
+    "id": 4,
+    "type": 3,
+    "title": "基于缺失值与异常值的分析对Lending Club数据进行预处理",
+    "img": "",
+    "targetUrl": "https://work.datafountain.cn/forum?id=68&type=2&source=1",
+    "sort": 4,
+    "invalid": 1,
+    "createdAt": "2021-04-28T02:06:40.000Z",
+    "updatedAt": "2021-07-28T02:09:42.000Z"
+   },
+   {
+    "id": 37,
+    "type": 3,
+    "title": "基于LGB实现新闻文本分类-CCF2020",
+    "img": "",
+    "targetUrl": "https://work.datafountain.cn/forum?id=448&type=2&source=1",
+    "sort": 5,
+    "invalid": 1,
+    "createdAt": "2021-07-28T01:59:31.000Z",
+    "updatedAt": "2021-07-28T02:09:38.000Z"
+   }
+  ],
+  "articles": [
+   {
+    "id": 9,
+    "type": 4,
+    "title": "数据科学入门指南：新手如何步入数据科学领域？",
+    "img": "",
+    "targetUrl": "https://discussion.datafountain.cn/articles/detail/465",
+    "sort": 1,
+    "invalid": 1,
+    "createdAt": "2021-04-30T02:25:05.000Z",
+    "updatedAt": "2021-04-30T02:38:26.000Z"
+   },
+   {
+    "id": 10,
+    "type": 4,
+    "title": "【读文献】注意力机制在推荐系统中的应用",
+    "img": "",
+    "targetUrl": "https://discussion.datafountain.cn/articles/detail/446",
+    "sort": 2,
+    "invalid": 1,
+    "createdAt": "2021-04-30T02:25:20.000Z",
+    "updatedAt": "2021-04-30T02:38:18.000Z"
+   },
+   {
+    "id": 12,
+    "type": 4,
+    "title": "混淆矩阵（Confusion Matrix）分析",
+    "img": "",
+    "targetUrl": "https://discussion.datafountain.cn/articles/detail/551",
+    "sort": 4,
+    "invalid": 1,
+    "createdAt": "2021-04-30T02:25:47.000Z",
+    "updatedAt": "2021-07-28T02:07:47.000Z"
+   },
+   {
+    "id": 13,
+    "type": 4,
+    "title": "日本“AI 鱼脸识别”项目，每分钟识别 100 条",
+    "img": "",
+    "targetUrl": "https://discussion.datafountain.cn/articles/detail/475",
+    "sort": 5,
+    "invalid": 1,
+    "createdAt": "2021-04-30T02:25:59.000Z",
+    "updatedAt": "2021-04-30T02:38:24.000Z"
+   }
+  ],
+  "special": [
+   {
+    "id": 77,
+    "title": "2026 6G/B6G 无线通信AI大赛",
+    "route": "WAIC-20266GAI",
+    "banner_url": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-08-17/83-%E4%B8%BBK-Banner1920%5E604-296695.jpg",
+    "start_time": "2026-08-15T16:00:00.000Z",
+    "end_time": "2026-11-30T15:59:59.000Z",
+    "@raceId := c.attach_race_id": 262,
+    "organ": "[{\"id\": 226, \"name\": \"IMT-2030（6G）推进组\", \"role\": 1, \"role_name\": \"主办单位\", \"role_name_en\": \"sponsing organizer\"},{\"id\": 166, \"name\": \"OPPO\", \"role\": 3, \"role_name\": \"承办单位\", \"role_name_en\": \"cheng-ban organizer\"}]",
+    "signup": 1
+   },
+   {
+    "id": 76,
+    "title": "AI新睿人才“星探计划”",
+    "route": "ruichuang",
+    "banner_url": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-04-07/2026.3.31-%E4%B8%93%E9%A2%98%E9%A1%B5%E5%A4%A7banner%E5%9B%BE%201920x562px%EF%BC%8C%20%E6%8B%B7%E8%B4%9D-183286.jpg",
+    "start_time": "2026-04-06T16:00:00.000Z",
+    "end_time": "2026-08-31T15:59:59.000Z",
+    "@raceId := c.attach_race_id": 261,
+    "organ": "[{\"id\": 292, \"name\": \" 烟台睿创微纳技术股份有限公司\", \"role\": 1, \"role_name\": \"主办单位\", \"role_name_en\": \"sponsing organizer\"}]",
+    "signup": 1
+   },
+   {
+    "id": 75,
+    "title": "“睿创杯”第二届高校创新创业大赛",
+    "route": "dzjs",
+    "banner_url": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2026-03-04/2026.3.4-%E4%B8%93%E9%A2%98%E9%A1%B5%E5%A4%A7banner%E5%9B%BE%201920x562px%EF%BC%8C%20%E6%8B%B7%E8%B4%9D-404015.jpg",
+    "start_time": "2026-03-15T16:00:00.000Z",
+    "end_time": "2026-08-31T15:59:59.000Z",
+    "@raceId := c.attach_race_id": 259,
+    "organ": "[{\"id\": 291, \"name\": \"中国电子学会&睿创微纳\", \"role\": 1, \"role_name\": \"主办单位\", \"role_name_en\": \"sponsing organizer\"}]",
+    "signup": 4
+   },
+   {
+    "id": 73,
+    "title": "第三届香港中文大学（深圳）“神仙湖”国际创新创业大赛",
+    "route": "fairylake2025",
+    "banner_url": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2025-10-14/DF-%E8%B5%9B%E4%BA%8B%E9%A1%B5%E9%9D%A2%E5%91%88%E7%8E%B0-%E8%B5%9B%E4%BA%8B%E4%B8%93%E9%A2%98%E9%A1%B5%E9%A1%B6%E9%83%A8Banner%E5%9B%BE%402x-603364.png",
+    "start_time": "2025-09-17T16:00:00.000Z",
+    "end_time": "2026-02-01T15:59:59.000Z",
+    "@raceId := c.attach_race_id": 255,
+    "organ": "[{\"id\": 274, \"name\": \"香港中文大学（深圳）\", \"role\": 1, \"role_name\": \"主办单位\", \"role_name_en\": \"sponsing organizer\"}]",
+    "signup": 4
+   },
+   {
+    "id": 72,
+    "title": "2025 6G/B6G无线通信AI大赛",
+    "route": "WAIC-20256GAI",
+    "banner_url": "https://competition-oss.datafountain.cn/dfadminwebsite-production/uploads/images/2025-08-05/83-%E4%B8%BBK-%E8%B5%9B%E4%BA%8B%E4%B8%93%E9%A2%98%E9%A1%B5%E9%A1%B6%E9%83%A8Banner1920%5E562-653794.jpg",
+    "start_time": "2025-07-07T16:00:00.000Z",
+    "end_time": "2025-12-31T15:59:59.000Z",
+    "@raceId := c.attach_race_id": 252,
+    "organ": "[{\"id\": 226, \"name\": \"IMT-2030（6G）推进组\", \"role\": 1, \"role_name\": \"主办单位\", \"role_name_en\": \"sponsing organizer\"},{\"id\": 166, \"name\": \"OPPO\", \"role\": 3, \"role_name\": \"承办单位\", \"role_name_en\": \"cheng-ban organizer\"}]",
+    "signup": 1
+   }
+  ]
+ }
+}

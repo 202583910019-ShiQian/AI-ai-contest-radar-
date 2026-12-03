@@ -1,0 +1,14 @@
+services:
+  radar:
+    build: .
+    image: ai-contest-radar
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # Docker mode records feedback through signed links served by this container.
+      RADAR_FEEDBACK_MODE: web
+    volumes:
+      - ./data:/data
+      - ./config.yaml:/app/config.yaml:ro
+    ports:
+      - "8080:8080"

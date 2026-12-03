@@ -1,0 +1,108 @@
+# AI 竞赛雷达配置。改完提交即可生效，无需改代码。
+
+timezone: Asia/Shanghai
+database: data/radar.db
+
+# 数据源开关。Kaggle 需要 KAGGLE_USERNAME / KAGGLE_KEY，没有就自动跳过。
+sources:
+  kaggle: {enabled: true}
+  tianchi: {enabled: true, max_pages: 4}
+  datafountain: {enabled: true}   # CCF BDCI 在 DataFountain 上举办
+  xfyun: {enabled: true}          # 讯飞 iFLYTEK AI 开发者大赛
+  zindi: {enabled: true}
+  evalai: {enabled: true}
+  drivendata: {enabled: true}
+  codalab: {enabled: true}
+
+# 关注方向及权重（1.0 = 最关注）。名字必须在下面的 categories 里定义。
+interests:
+  llm: 1.0
+  nlp: 0.9
+  cv: 0.9
+  finance: 0.8
+  recsys: 0.8
+
+# 分类定义：label 用于消息展示，keywords 用于规则匹配（大模型不可用时的兜底，大小写不敏感）。
+categories:
+  llm:
+    label: 大模型
+    keywords: [llm, large language model, 大模型, 大语言模型, gpt, rag, agent, agentic, 智能体, prompt,
+               提示词, fine-tuning, 微调, instruction, reasoning, 推理, chatbot, 对话, generative ai, genai,
+               生成式, aigc, skill, qwen, llama]
+  nlp:
+    label: NLP
+    keywords: [nlp, natural language, 自然语言, text, 文本, translation, 翻译, 问答, question answering,
+               information extraction, 信息抽取, 实体, ner, sentiment, 情感, summarization, 摘要, 知识图谱,
+               knowledge graph, 语义, tokeni, retrieval, 检索, ocr, 文档]
+  cv:
+    label: CV
+    keywords: [computer vision, 计算机视觉, image, 图像, vision, 视觉, detection, 检测, segmentation, 分割,
+               video, 视频, 3d, point cloud, 点云, ocr, 遥感, remote sensing, 目标识别, object, pose,
+               多模态, multimodal, multi-modal, vlm, diffusion, 生成图]
+  finance:
+    label: 金融
+    keywords: [finance, financial, 金融, 量化, quant, stock, 股票, algorithmic trading, 量化交易, 金融交易, 风控, risk, credit, 信贷,
+               fraud, 欺诈, 反洗钱, 银行, bank, insurance, 保险, 证券, 支付, payment, 资金]
+  recsys:
+    label: 推荐系统
+    keywords: [recommend, 推荐, recsys, ctr, 点击率, click-through, ranking, 排序, 召回, 个性化,
+               personaliz, 广告, advertis, user behavior, 用户行为, 电商, e-commerce, 搜索排序]
+  speech:
+    label: 语音
+    keywords: [speech, 语音, audio, 音频, asr, tts, speaker, 说话人, 声纹, music, 音乐]
+  tabular:
+    label: 表格/预测
+    keywords: [tabular, 表格数据, forecast, 预测, time series, 时间序列, regression, 回归]
+
+# 标题/简介里出现这些词的赛事直接排除。
+exclude_keywords: [少儿, 中小学, 青少年, 小学生]
+
+# 是否推送常年开放的练习赛、学习赛、赛后评测。
+include_practice: false
+
+# 本机算力：用于“硬件要求”打分。
+hardware:
+  gpu_vram_gb: 8
+
+# 奖金折算成人民币用于比较，近似值即可。
+fx_to_cny: {CNY: 1.0, USD: 7.1, EUR: 7.7, GBP: 9.0, ZAR: 0.39, INR: 0.085, JPY: 0.047}
+
+# 综合分权重：匹配度、含金量、剩余时间、参与难度、硬件要求。
+weights: {match: 0.40, prize: 0.20, time: 0.15, difficulty: 0.10, hardware: 0.15}
+
+notify:
+  new_min_score: 55          # 新赛事达到该分数且匹配方向才实时推送
+  min_match: 0.3
+  max_new_per_message: 8
+  remind_before_hours: [72, 24]   # 截止前 3 天、24 小时提醒
+  remind_min_score: 60       # 未标记“感兴趣”的赛事达到该分数也提醒
+  digest_hour: 9             # 每天 9 点后第一次运行时发摘要
+  digest_top_n: 10
+  weekly_digest_weekday: 0   # 周一的摘要扩展为周报（0=周一）
+  send_empty_digest: false
+
+llm:
+  enabled: true
+  base_url: https://api.deepseek.com   # 任意 OpenAI 兼容接口
+  model: deepseek-chat
+  api_key_env: DEEPSEEK_API_KEY
+  batch_size: 8
+  max_per_run: 40            # 每次最多分类多少个新赛事，控制成本
+
+feedback:
+  # github: 点击链接打开预填的 Issue，提交后下次运行读取（适合 GitHub Actions）
+  # web:    点击链接直接记录（适合 Docker 自托管，需要公网地址和 RADAR_FEEDBACK_SECRET）
+  # none:   不显示反馈链接
+  mode: github
+  github_repo: ""            # 留空时使用 Actions 里的 GITHUB_REPOSITORY
+  allowed_users: []          # 仓库协作者之外，允许哪些 GitHub 用户提交反馈
+  public_base_url: ""        # web 模式下的公网地址，也可用环境变量 RADAR_PUBLIC_URL
+  learning_rate: 0.4
+
+wecom:
+  webhook_env: WECOM_WEBHOOK_KEY   # 群机器人 webhook 的 key，或完整 URL
+
+serve:
+  interval_minutes: 30
+  host: 0.0.0.0
+  port: 8080
