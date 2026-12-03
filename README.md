@@ -27,7 +27,7 @@
 ## 快速开始（本地）
 
 ```bash
-git clone https://github.com/<你的用户名>/ai-contest-radar.git
+git clone https://github.com/202583910019-ShiQian/AI-ai-contest-radar-.git ai-contest-radar
 cd ai-contest-radar
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -36,17 +36,25 @@ python -m contest_radar sources          # 检查各数据源是否可访问
 python -m contest_radar run --dry-run    # 完整跑一遍，只打印消息，不推送也不写数据库
 ```
 
-需要的环境变量见 [.env.example](.env.example)。都可以不填：没有 Kaggle 凭据就跳过 Kaggle，没有大模型 key 就只用关键词分类，没有 webhook 就不推送。
+需要的环境变量见 [.env.example](.env.example)。都可以不填：没有 Kaggle 凭据就跳过 Kaggle，没有大模型 key 就只用关键词分类，没有配置任何推送渠道就不推送。
 
-### 企业微信机器人
+### 推送渠道（至少配一个，可同时启用）
 
-群聊 → 右上角 → 添加群机器人 → 复制 webhook 地址，`key=` 后面那段就是 `WECOM_WEBHOOK_KEY`（填完整 URL 也可以）。
+**邮件（QQ 邮箱，免费）**：QQ 邮箱网页版 → 设置 → 账号与安全 → 安全设置 → 开启「POP3/IMAP/SMTP 服务」，按提示验证后得到 16 位授权码。
+
+- `RADAR_SMTP_USER`：发件邮箱，如 `123456@qq.com`
+- `RADAR_SMTP_PASSWORD`：上面的授权码（不是 QQ 密码）
+- `RADAR_MAIL_TO`：收件人，多个用逗号分隔；留空则发给自己
+
+其他邮箱改 `config.yaml` 里的 `email.smtp_host` 即可（如 163 邮箱用 `smtp.163.com`）。
+
+**企业微信群机器人**：群聊 → 右上角 → 添加群机器人 → 复制 webhook 地址，`key=` 后面那段就是 `WECOM_WEBHOOK_KEY`（填完整 URL 也可以）。
 
 ## 部署方式一：GitHub Actions（推荐，免服务器）
 
 1. Fork 本仓库。
 2. Settings → Secrets and variables → Actions，添加：
-   - `WECOM_WEBHOOK_KEY`（必填）
+   - 推送渠道（至少一组）：`RADAR_SMTP_USER` + `RADAR_SMTP_PASSWORD`（+ 可选 `RADAR_MAIL_TO`），或 `WECOM_WEBHOOK_KEY`
    - `DEEPSEEK_API_KEY`（可选）
    - `KAGGLE_USERNAME`、`KAGGLE_KEY`（可选，在 Kaggle 设置页 Create New Token 获取）
 3. Actions 页面启用 workflow，手动运行一次 `radar`。

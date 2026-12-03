@@ -1,10 +1,13 @@
+import smtplib
 from datetime import datetime, timedelta, timezone
+
+import pytest
 
 from contest_radar.classify import apply_rules, keyword_hits, merge_llm, parse_llm_items
 from contest_radar.dedupe import find_duplicates
 from contest_radar.feedback import LinkBuilder, TITLE_RE, compute_prefs, sign, verify
 from contest_radar.models import Contest
-from contest_radar.notify import MAX_BYTES, contest_block, pack
+from contest_radar.notify import MAX_BYTES, PushError, Pusher, contest_block, markdown_to_html, pack, subject_of
 from contest_radar.scoring import excluded, score_contest
 from contest_radar.store import Store
 from contest_radar.timeutil import parse_iso, parse_local
@@ -128,3 +131,58 @@ def test_markdown_title_brackets_escaped(settings):
     c = make(title="[Beta] Contest")
     score_contest(c, settings, {}, NOW)
     assert "[【Beta】 Contest](https://example.com/a)" in contest_block(c, settings, NOW)
+
+
+def test_email_html_renders_links_and_escapes_content(settings):
+    c = make(title="<script>x</script> & LLM", description='<font color="warning">fake</font> <img src=x>',
+             url="https://example.com/a?x=1&y=2", categories=["llm"])
+    score_contest(c, settings, {}, NOW)
+    md = "## 🆕 新赛事 1 个\n\n" + contest_block(c, settings, NOW, None, 1)
+    out = markdown_to_html(md)
+    assert "<h3>🆕 新赛事 1 个</h3>" in out
+    assert '<a href="https://example.com/a?x=1&amp;y=2">' in out
+    assert "<script>" not in out and "<img" not in out and "&lt;script&gt;" in out
+    assert '<span style="color:#d97706">' in out           # our own score tag is rendered
+    assert out.count("<span") == 2                         # the description's fake font tag stays escaped
+    assert subject_of(md) == "🆕 新赛事 1 个"
+
+
+class FakeSMTP:
+    sent = []
+
+    def __init__(self, host, port, timeout):
+        self.host, self.port = host, port
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+    def login(self, user, password):
+        if password != "auth-code":
+            raise smtplib.SMTPAuthenticationError(535, b"bad")
+
+    def send_message(self, msg):
+        FakeSMTP.sent.append(msg)
+
+
+def test_email_channel_and_fanout(settings, monkeypatch):
+    monkeypatch.setattr(smtplib, "SMTP_SSL", FakeSMTP)
+    FakeSMTP.sent = []
+    assert not Pusher(None, settings).available
+
+    monkeypatch.setenv("RADAR_SMTP_USER", "me@qq.com")
+    monkeypatch.setenv("RADAR_SMTP_PASSWORD", "auth-code")
+    p = Pusher(None, settings)
+    assert p.available and [type(ch).__name__ for ch in p.channels] == ["Email"]
+    p.send("## ⏰ 截止提醒 1 个\n\n**1. [A](https://example.com)**")
+    msg = FakeSMTP.sent[-1]
+    assert msg["To"] == "me@qq.com" and msg["Subject"] == "⏰ 截止提醒 1 个"
+    assert '<a href="https://example.com">A</a>' in msg.get_body(("html",)).get_content()
+
+    monkeypatch.setenv("RADAR_MAIL_TO", "a@x.com, b@y.com")
+    monkeypatch.setenv("RADAR_SMTP_PASSWORD", "wrong")
+    p = Pusher(None, settings)
+    with pytest.raises(PushError, match="SMTP"):
+        p.send("## t")

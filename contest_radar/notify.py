@@ -1,9 +1,14 @@
 from __future__ import annotations
 
+import html
 import logging
 import os
+import re
+import smtplib
 import time
 from datetime import datetime
+from email.message import EmailMessage
+from email.utils import formataddr
 
 from .models import Contest
 from .scoring import to_cny
@@ -111,26 +116,19 @@ def pack(title: str, items: list[tuple[str, list[str]]], footer: str = "") -> li
 
 
 class WeCom:
-    def __init__(self, http, settings, dry_run: bool = False):
+    def __init__(self, http, settings):
         self.http = http
         env = settings["wecom"]["webhook_env"]
         self.key = os.environ.get(env, "").strip()
         if self.key.startswith("http"):
             self.key = self.key.split("key=", 1)[-1]
-        self.dry_run = dry_run
         self.sent = 0
 
     @property
     def available(self) -> bool:
-        return self.dry_run or bool(self.key)
+        return bool(self.key)
 
     def send(self, markdown: str) -> None:
-        if self.dry_run:
-            print("\n" + "=" * 60 + "\n" + markdown)
-            self.sent += 1
-            return
-        if not self.key:
-            raise PushError("WECOM_WEBHOOK_KEY is not set")
         payload = {"msgtype": "markdown", "markdown": {"content": markdown}}
         for attempt in range(2):
             r = self.http.session.post(WECOM_API, params={"key": self.key}, json=payload, timeout=20)
@@ -146,3 +144,100 @@ class WeCom:
                 time.sleep(61)
                 continue
             raise PushError(f"WeCom errcode={code} errmsg={resp.get('errmsg')}")
+
+
+FONT_COLORS = {"warning": "#d97706", "comment": "#888888", "info": "#16a34a"}
+# Matched against already-escaped text, so contest titles/descriptions can never inject markup.
+ESC_FONT_RE = re.compile(r'&lt;font color="(warning|comment|info)"&gt;(.*?)&lt;/font&gt;')
+LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def inline_html(text: str) -> str:
+    out = html.escape(text, quote=False)
+    out = ESC_FONT_RE.sub(lambda m: f'<span style="color:{FONT_COLORS[m.group(1)]}">{m.group(2)}</span>', out)
+    out = LINK_RE.sub(lambda m: f'<a href="{html.escape(html.unescape(m.group(2)))}">{m.group(1)}</a>', out)
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", out)
+
+
+def markdown_to_html(md: str) -> str:
+    rows = []
+    for line in md.split("\n"):
+        if line.startswith("## "):
+            rows.append(f"<h3>{inline_html(line[3:])}</h3>")
+        elif line.startswith("> "):
+            rows.append(f'<div style="margin-left:1em;color:#444">{inline_html(line[2:])}</div>')
+        elif line.strip():
+            rows.append(f"<div>{inline_html(line)}</div>")
+        else:
+            rows.append('<div style="height:.8em"></div>')
+    return ('<div style="font-family:sans-serif;font-size:14px;line-height:1.6">'
+            + "\n".join(rows) + "</div>")
+
+
+def subject_of(md: str) -> str:
+    first = md.split("\n", 1)[0].lstrip("# ").strip()
+    return first or "AI 赛事雷达"
+
+
+class Email:
+    """SMTP over SSL; defaults fit QQ Mail (smtp.qq.com:465, password = 授权码)."""
+
+    def __init__(self, settings):
+        cfg = settings["email"]
+        self.host = cfg["smtp_host"]
+        self.port = int(cfg["smtp_port"])
+        self.user = os.environ.get(cfg["user_env"], "").strip()
+        self.password = os.environ.get(cfg["password_env"], "").strip()
+        to = os.environ.get(cfg["to_env"], "").strip() or self.user
+        self.to = [x.strip() for x in to.split(",") if x.strip()]
+        self.sent = 0
+
+    @property
+    def available(self) -> bool:
+        return bool(self.user and self.password and self.to)
+
+    def send(self, markdown: str) -> None:
+        msg = EmailMessage()
+        msg["Subject"] = subject_of(markdown)
+        msg["From"] = formataddr(("AI 赛事雷达", self.user))
+        msg["To"] = ", ".join(self.to)
+        msg.set_content(markdown)
+        msg.add_alternative(markdown_to_html(markdown), subtype="html")
+        try:
+            with smtplib.SMTP_SSL(self.host, self.port, timeout=30) as smtp:
+                smtp.login(self.user, self.password)
+                smtp.send_message(msg)
+        except (smtplib.SMTPException, OSError) as e:
+            raise PushError(f"SMTP {type(e).__name__}: {e}") from e
+        self.sent += 1
+
+
+class Pusher:
+    """Fans a message out to every configured channel; fails only if all of them fail."""
+
+    def __init__(self, http, settings, dry_run: bool = False):
+        self.dry_run = dry_run
+        self.channels = [ch for ch in (WeCom(http, settings), Email(settings)) if ch.available]
+        self.sent = 0
+
+    @property
+    def available(self) -> bool:
+        return self.dry_run or bool(self.channels)
+
+    def send(self, markdown: str) -> None:
+        if self.dry_run:
+            print("\n" + "=" * 60 + "\n" + markdown)
+            self.sent += 1
+            return
+        if not self.channels:
+            raise PushError("no push channel configured (set WECOM_WEBHOOK_KEY or RADAR_SMTP_USER/RADAR_SMTP_PASSWORD)")
+        errors = []
+        for ch in self.channels:
+            try:
+                ch.send(markdown)
+            except Exception as e:
+                errors.append(f"{type(ch).__name__}: {e}")
+                log.error("push via %s failed: %s", type(ch).__name__, e)
+        if len(errors) == len(self.channels):
+            raise PushError("; ".join(errors))
+        self.sent += 1

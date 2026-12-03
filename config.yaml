@@ -99,8 +99,17 @@ feedback:
   public_base_url: ""        # web 模式下的公网地址，也可用环境变量 RADAR_PUBLIC_URL
   learning_rate: 0.4
 
+# 推送渠道：配置了哪个就发哪个，可同时启用。
+
 wecom:
   webhook_env: WECOM_WEBHOOK_KEY   # 群机器人 webhook 的 key，或完整 URL
+
+email:
+  smtp_host: smtp.qq.com           # QQ 邮箱；163 邮箱用 smtp.163.com
+  smtp_port: 465                   # SSL 端口
+  user_env: RADAR_SMTP_USER        # 发件邮箱，如 123456@qq.com
+  password_env: RADAR_SMTP_PASSWORD  # 邮箱的 SMTP 授权码（不是登录密码）
+  to_env: RADAR_MAIL_TO            # 收件人，多个用逗号分隔；留空则发给自己
 
 serve:
   interval_minutes: 30

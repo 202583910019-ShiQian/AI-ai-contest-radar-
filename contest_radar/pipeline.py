@@ -10,7 +10,7 @@ from .dedupe import find_duplicates
 from .feedback import LinkBuilder, compute_prefs, sync_github
 from .models import Contest
 from .net import Http
-from .notify import WeCom, contest_block, days_left, pack
+from .notify import Pusher, contest_block, days_left, pack
 from .scoring import excluded, score_contest
 from .sources import LABELS, SOURCES, SourceSkipped
 from .store import Store
@@ -61,7 +61,7 @@ class Radar:
         self.now = now or now_utc()
         self.report = Report()
         self.links = LinkBuilder(settings)
-        self.push = WeCom(self.http, settings, dry_run=self.opts.dry_run)
+        self.push = Pusher(self.http, settings, dry_run=self.opts.dry_run)
 
     # ---- collection -----------------------------------------------------
     def collect(self) -> list[Contest]:
@@ -306,7 +306,7 @@ class Radar:
             self.reminders(scored)
             self.digest(scored)
         else:
-            self.report.push_error = "WECOM_WEBHOOK_KEY is not set; nothing was pushed"
+            self.report.push_error = "no push channel configured; nothing was pushed"
         if self.report.fetched and self.push.available:
             self.store.set_meta("bootstrapped", to_iso(self.now))
         self.store.log_run(self.report.as_dict(), self.now)

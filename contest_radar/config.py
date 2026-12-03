@@ -44,6 +44,13 @@ DEFAULTS = {
         "learning_rate": 0.4,
     },
     "wecom": {"webhook_env": "WECOM_WEBHOOK_KEY"},
+    "email": {
+        "smtp_host": "smtp.qq.com",
+        "smtp_port": 465,
+        "user_env": "RADAR_SMTP_USER",
+        "password_env": "RADAR_SMTP_PASSWORD",
+        "to_env": "RADAR_MAIL_TO",
+    },
     "serve": {"interval_minutes": 30, "host": "0.0.0.0", "port": 8080},
 }
 
